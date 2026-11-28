@@ -165,6 +165,14 @@ The application contains four sections:
 
 The prediction page asks the user for five inputs: hotel type, lead time, deposit type, total special requests, and average daily rate (ADR). The application uses saved default values for the remaining model features.
 
+<p align="center">
+  <img src="images/streamlit_home.png" alt="Streamlit app home page" width="700">
+</p>
+
+<p align="center">
+  <img src="images/streamlit_prediction.png" alt="Streamlit app prediction page" width="700">
+</p>
+
 ## 📁 Repository Structure
 
 ```
